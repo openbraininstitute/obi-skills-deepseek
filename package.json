@@ -1,0 +1,49 @@
+{
+  "name": "@openbraininstitute/dsh-open-brain-institute",
+  "version": "0.1.12",
+  "description": "Build, simulate and analyze neuron and circuit models on the Open Brain Institute platform, with literature grounding and reproducible results.",
+  "icon": "./assets/logo.png",
+  "author": {
+    "name": "Open Brain Institute",
+    "url": "https://www.openbraininstitute.org"
+  },
+  "homepage": "https://www.openbraininstitute.org",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/openbraininstitute/obi-skills-deepseek.git"
+  },
+  "license": "Apache-2.0",
+  "keywords": [
+    "neuroscience",
+    "simulation",
+    "open-brain-institute"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "assets",
+    "skills"
+  ],
+  "engines": {
+    "dsh": ">=0.2.3-alpha.4"
+  },
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-skill-filesystem": "*"
+  }
+}
