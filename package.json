@@ -1,6 +1,6 @@
 {
   "name": "@openbraininstitute/dsh-open-brain-institute",
-  "version": "0.1.12",
+  "version": "0.1.13",
   "description": "Build, simulate and analyze neuron and circuit models on the Open Brain Institute platform, with literature grounding and reproducible results.",
   "icon": "./assets/logo.png",
   "author": {
